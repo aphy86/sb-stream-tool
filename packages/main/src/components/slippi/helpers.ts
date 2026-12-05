@@ -90,7 +90,7 @@ export function getWinner(
       const winnerTeamId = settings.players.find(
         (player) => player.playerIndex === firstPlace.playerIndex,
       )?.teamId;
-      if (winnerTeamId) {
+      if (winnerTeamId != null) {
         return gameEnd.placements
           .filter((player) => {
             const playerTeamId = settings.players.find(
