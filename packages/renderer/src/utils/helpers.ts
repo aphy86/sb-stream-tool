@@ -28,7 +28,7 @@ export const ActionToName: Record<Action, string> = {
   "team-left-score-up": "Increase left team's score by 1",
   "team-right-score-up": "Increase right team's score by 1",
   "team-left-score-down": "Decrease left team's score by 1",
-  "team-right-score-down": "Decrease left team's score by 1",
+  "team-right-score-down": "Decrease right team's score by 1",
 };
 
 export function isAbortError(error: unknown) {

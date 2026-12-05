@@ -163,7 +163,7 @@ function getTeamsWinnersFallback(
   if (sortedTeams.length <= 0) return [];
 
   return sortedTeams[0].players.flatMap((player) =>
-    player.playerIndex ? [player.playerIndex] : [],
+    player.playerIndex != null ? [player.playerIndex] : [],
   );
 }
 
@@ -196,7 +196,7 @@ function getFfaWinnersFallback(players: PostFrameUpdateType[]): number[] {
   );
 
   return winners.flatMap((winner) =>
-    winner.playerIndex ? [winner.playerIndex] : [],
+    winner.playerIndex != null ? [winner.playerIndex] : [],
   );
 }
 export function getStartGameData(
