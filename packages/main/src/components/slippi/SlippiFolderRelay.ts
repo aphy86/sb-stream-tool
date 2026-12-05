@@ -96,8 +96,8 @@ export class SlippiFolderRelay implements SlippiRelay {
           type: "slippi-folder",
           status: "error",
         });
-        throw err;
-        // return;
+        // throw err;
+        return;
       }
       if (!gameState?.settings && settings) {
         // a new game has ACTUALLY started, since the settings portion didn't exist before and there are new settings

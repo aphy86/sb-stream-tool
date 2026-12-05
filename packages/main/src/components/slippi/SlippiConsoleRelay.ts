@@ -152,7 +152,7 @@ export class SlippiConsoleRelay implements SlippiRelay {
       this.lastFrame = frame;
       for (const player of Object.values(frame.players)) {
         if (player) {
-          const damage = (player.pre.percent ?? 0) - (player.post.percent ?? 0);
+          const damage = (player.post.percent ?? 0) - (player.pre.percent ?? 0);
           const playerNum = player.post.playerIndex ?? -999;
           // if stock transition, don't add damage (you need to find out how much damage was dealt every frame, by using post.percent - pre.percent)
           // e.g. pre: 200, post: 0, because of stock transition, don't add to damage
